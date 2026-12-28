@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="default.xml" />
+  <remote name="aosp" fetch="https://android.googlesource.com/" />
+  <project name="platform/prebuilts/clang/host/linux-x86" path="prebuilts/clang/host/linux-x86" revision="77c95e8253c2c82ffd4fee92c0ad9f5ac1e8ca04" remote="aosp" />
+  <project name="platform/prebuilts/rust" path="prebuilts/rust" revision="5c78b1e636b2bf68d46a6980437590fddca64147" remote="aosp" />
+  <project name="platform/prebuilts/clang-tools" path="prebuilts/clang-tools" revision="c03d5bc912878cdcbdc38fcb003e94116b978956" remote="aosp" />
+  <project name="kernel/prebuilts/build-tools" path="prebuilts/kernel-build-tools" revision="811c6e2938d53b3c318d7635b03931601a68c765" remote="aosp" />
+  <project name="kernel/build" path="build/kernel" revision="72896261a1612d43fc2fa4c7788fd3ecddbed8d3" remote="aosp" />
+</manifest>

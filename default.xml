@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="local" fetch="." />
+  <default remote="local" revision="refs/heads/main" />
+  <project name="android_kernel_coosea_mt6858" path="common" revision="1ea8d9087ebaf5f5fa942cfb0791d4b875fd19ec" upstream="refs/heads/main">
+    <linkfile src="." dest="kernel-6.12" />
+  </project>
+  <project name="android_kernel_modules_coosea_mt6858" path="kernel_device_modules-6.12" revision="bd0bd1accd8994f8cc4139fc6ab609e46851d013" upstream="refs/heads/main" />
+  <project name="android_vendor_mediatek_kernel_modules" path="vendor/mediatek/kernel_modules" revision="1b9fa2ffad7333c7842891e68ecd8ebcf396c762" upstream="refs/heads/main" />
+</manifest>

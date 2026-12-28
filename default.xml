@@ -6,6 +6,6 @@
     <linkfile src="." dest="kernel-6.12" />
     <linkfile src=".bazelignore" dest=".bazelignore" />
   </project>
-  <project name="android_kernel_modules_coosea_mt6858" path="kernel_device_modules-6.12" revision="822ab666c3c8b25292352448bcd162ba0c7a579f" upstream="refs/heads/main" />
+  <project name="android_kernel_modules_coosea_mt6858" path="kernel_device_modules-6.12" revision="68b06620ee0d05ed24c7febbdefbf9c66d2b8fb5" upstream="refs/heads/main" />
   <project name="android_vendor_mediatek_kernel_modules" path="vendor/mediatek/kernel_modules" revision="38c58e6b048c3cf887fc29b8773ccb0b095f7ace" upstream="refs/heads/main" />
 </manifest>
